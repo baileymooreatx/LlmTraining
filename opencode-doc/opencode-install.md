@@ -20,8 +20,6 @@ This installs the desktop app at:
 
 You do **not** need a `~/.opencode` directory for the DMG install.
 
----
-
 ## 2. Add the bundled CLI to your PATH
 
 The DMG app includes a CLI binary here:
@@ -63,8 +61,6 @@ Then reload:
 source ~/.zshrc
 ```
 
----
-
 ## 3. Authenticate a model provider
 
 OpenCode needs access to a model provider. You do **not** need an OpenCode
@@ -98,8 +94,6 @@ After connecting a provider, choose a model with:
 /models
 ```
 
----
-
 ## 4. Do you need an OpenCode account?
 
 Only if you want to use OpenCode’s hosted services:
@@ -129,8 +123,6 @@ For an OpenCode Console API key:
 2. Go to **Account → Personal API keys**.
 3. Click **Add API key**.
 4. Copy the `oc_sk_...` key when shown — it is only displayed once.
-
----
 
 ## 5. Configure IntelliJ to use OpenCode via ACP
 
@@ -175,8 +167,6 @@ If IntelliJ asks for an API key for the connected agent:
   usually sufficient.
 - Only enter an `oc_sk_...` key if IntelliJ is specifically connecting to
   OpenCode Console/Go, not the local ACP agent.
-
----
 
 ## 6. Troubleshooting
 
