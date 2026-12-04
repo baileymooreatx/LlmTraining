@@ -1,12 +1,14 @@
 # Learn to LLM  
 
-My notes about Large Language Models (LLMs)
+My notes about Large Language Models (LLMs)  
 
-## Training Plan to Learn how use LLM skills to Automate All the Things
+## Directories  
 
-This repository was initially created to house a practical roadmap to learn to 
-use LLMs to facilitate automation.  
+- `ModelTraining` contains a thirteen part series on how models are 
+  [trained](ModelTraining/README.md) and a primer on neural networks.  
+- `OpenCode` should be avoided because it contains information about the AI 
+  coding assistant `opencode`.  
+- `LearnLlmEmpoweredAutomation` contains my original plan to learn to use LLMs 
+  for DevOps and Platform Engineering.  
 
-Start with [Roadmap](LearnLlmEmpoweredAutomation/RoadMap.md) for the high level plan.  
-[Calendar](LearnLlmEmpoweredAutomation/Calendar.md) provides a timeline for learning.  
-[Projects](LearnLlmEmpoweredAutomation/Projects.md) describes each project on the roadmap.  
+See the `README.md` in each directory for details.
