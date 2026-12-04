@@ -1,7 +1,7 @@
 # Weights and the Forward Pass
 
-> **File 2 of 13** · [← Back to Model Training](ModelTraining.md) 
-> · [Next: Loss Functions →](LossFunctions.md)
+> **File 2 of 14** · [← Back to Model Training](ModelTraining.md) 
+> · [Next: Activation Functions →](ActivationFunctions.md)
 
 ## What a Neural Network Actually Is
 

@@ -1,6 +1,7 @@
 # Model Training  
 
-> **File 1 of 13** · [Next: Weights and Forward Pass →](WeightsAndForwardPass.md)
+> **File 1 of 14** · [Next: Weights and Forward Pass 
+> →](WeightsAndForwardPass.md)
 
 LLM training is a **multi-stage process** that transforms a 
 [neural network](NeuralNetwork.md) from random parameters into a capable 

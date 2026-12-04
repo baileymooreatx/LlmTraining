@@ -1,6 +1,6 @@
 # Loss Functions
 
-> **File 3 of 13** · [← Back: Weights and Forward Pass →](WeightsAndForwardPass.md) 
+> **File 3 of 14** · [← Back: Activation Functions →](ActivationFunctions.md) 
 > · [Next: Backpropagation →](Backpropagation.md)
 
 ## The Problem
