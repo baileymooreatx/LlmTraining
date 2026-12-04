@@ -47,7 +47,7 @@ It's then deduplicated, filtered for quality (often using a classifier), and
 split into a domain mix. For example, Llama 3's pretraining mix was roughly 50%
 general knowledge, 25% math/reasoning, 17% code, 8% multilingual.
 
-### 2. Pretraining
+### 2. Pre-training
 
 The model's core task is **next-token prediction**: given a sequence of tokens,
 predict the next one. This is repeated over trillions of tokens (Llama 3 405B
@@ -62,11 +62,11 @@ forward pass → compute loss → backpropagate → update weights
 
 ### 3. Mid-Training (newer, ~2024 onward)
 
-A relatively new stage inserted between pretraining and post-training. The model
-is fed a smaller, higher-quality corpus (upweighted math, code, long documents)
-using the same next-token loss but at a decaying learning rate. This sharpens
-domain skills and extends context to 128K–256K tokens. Llama 4 uses synthetic
-reasoning data here.
+A relatively new stage inserted between pre-training and post-training. The 
+model is fed a smaller, higher-quality corpus (upweighted math, code, long 
+documents) using the same next-token loss but at a decaying learning rate. This 
+sharpens domain skills and extends context to 128K–256K tokens. Llama 4 uses 
+synthetic reasoning data here.
 
 ### 4. Supervised Fine-Tuning (SFT)
 
@@ -80,14 +80,14 @@ refusing harmful requests.
 This is where the model learns what humans *prefer*, not just what's
 grammatically correct. Several methods exist:
 
-| Method                                                | How it works                                                                    | Trade-off                                                        |
-|------------------------------------------------------------|---------------------------------------------------------------------------------|------------------------------------------------------------------|
-| **[RLHF](RLHF.md)** ([PPO](ProximalPolicyOptimization.md)) | Train a reward model on human comparisons → use RL to maximize that reward      | Most flexible but requires 4 models in GPU memory simultaneously |
-| **[DPO](DirectPreferenceOptimization.md)**   | Directly optimize on (chosen, rejected) pairs; no separate reward model         | Simpler, now dominant in open-source training                    |
-| **[RLVR](MidTrainingAndRLVR.md)**                          | Reward comes from an automatic verifier (unit test, proof checker, math answer) | Best for math/code; enabled DeepSeek-R1's emergent reasoning     |
+| Method                                                     | How it works                                                                                   | Trade-off                                                        |
+|------------------------------------------------------------|------------------------------------------------------------------------------------------------|------------------------------------------------------------------|
+| **[RLHF](RLHF.md)** ([PPO](ProximalPolicyOptimization.md)) | Train a reward model on human comparisons → use Reinforcement Learning to maximize that reward | Most flexible but requires 4 models in GPU memory simultaneously |
+| **[DPO](DirectPreferenceOptimization.md)**                 | Directly optimize on (chosen, rejected) pairs; no separate reward model                        | Simpler, now dominant in open-source training                    |
+| **[RLVR](MidTrainingAndRLVR.md)**                          | Reward comes from an automatic verifier (unit test, proof checker, math answer)                | Best for math/code; enabled DeepSeek-R1's emergent reasoning     |
 
-A KL-divergence penalty in all RL variants prevents the model from drifting too
-far from its SFT starting point.
+A [KL-divergence](KL-Divergence.md) penalty in all Reinforcement Learning 
+variants prevents the model from drifting too far from its SFT starting point.
 
 ## Cost Distribution
 

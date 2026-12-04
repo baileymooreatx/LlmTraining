@@ -34,12 +34,12 @@ the previous policy.
 
 PPO requires **four models** in GPU memory simultaneously:
 
-| Model                              | Role                                                   |
-|------------------------------------|--------------------------------------------------------|
-| Policy (the LLM being trained)     | Generates responses                                    |
-| Reference (frozen copy of the LLM) | Measures how far the policy has drifted (KL penalty)   |
-| Reward model                       | Scores generated responses                             |
-| Value/critic model                 | Estimates "how good is this state?" to reduce variance |
+| Model                              | Role                                                                     |
+|------------------------------------|--------------------------------------------------------------------------|
+| Policy (the LLM being trained)     | Generates responses                                                      |
+| Reference (frozen copy of the LLM) | Measures how far the policy has drifted ([KL penalty](KL-Divergence.md)) |
+| Reward model                       | Scores generated responses                                               |
+| Value/critic model                 | Estimates "how good is this state?" to reduce variance                   |
 
 That's why DPO  became popular — it gets similar
 alignment results using only the policy and reference model, skipping the reward

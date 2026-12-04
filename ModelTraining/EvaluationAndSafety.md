@@ -5,7 +5,7 @@
 
 ## Why This File Exists
 
-You've now seen how a model is built: pretraining → mid-training → SFT → RLVR →
+You've now seen how a model is built: pre-training → mid-training → SFT → RLVR →
 DPO. But none of those stages answer the question: **"Is it actually good?"** or
 **"Is it actually safe?"**
 

@@ -121,8 +121,9 @@ different model entirely."
 | Large (0.5–1.0)            | The anchor is tight. The model stays very close to the reference. Safer, but less improvement.                             |
 | **Typical starting point** | **0.1**                                                                                                                    |
 
-This is the same β concept as the KL penalty in RLHF. In DPO, it's baked
-directly into the loss formula rather than being a separate term.
+This is the same β concept as the [KL penalty](KL-Divergence.md) in RLHF. In 
+DPO, it's baked directly into the loss formula rather than being a separate 
+term.  
 
 ## Why It's Simpler Than RLHF
 
@@ -218,4 +219,4 @@ data and different loss functions.
 
 > **Next up:** [Mid-Training and RLVR →](MidTrainingAndRLVR.md)  
 > Newer training stages that sharpen specific capabilities (math, code,
-> reasoning) after pretraining but before alignment.
+> reasoning) after pre-training but before alignment.

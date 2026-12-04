@@ -12,27 +12,27 @@ alignment. They solve different problems:
 - **Mid-training** sharpens *knowledge and context* (math, code, long documents)
 - **RLVR** sharpens *reasoning* (multi-step logic, verifiable answers)
 
-Both sit after pretraining and before SFT/alignment.
+Both sit after pre-training and before SFT/alignment.
 
 ## Mid-Training
 
 ### What It Is
 
 Mid-training is a second round of next-token prediction (the same task as
-pretraining), but on a **smaller, higher-quality corpus** with a **decaying
-learning rate**. It's essentially "pretraining part 2" with a curated diet.
+pre-training), but on a **smaller, higher-quality corpus** with a **decaying
+learning rate**. It's essentially "pre-training part 2" with a curated diet.
 
 ### Why It Exists
 
-Pretraining is a one-shot event. If your pretraining corpus was 60% web text and
+pre-training is a one-shot event. If your pre-training corpus was 60% web text and
 10% code, but you later realize you need more math and longer documents, you
 can't just "add more code" — you'd have to retrain from scratch. Mid-training is
 the compromise: a shorter, cheaper second pass that upweights the domains you
 under-trained.
 
-### What's Different from Pretraining
+### What's Different from pre-training
 
-| | Pretraining | Mid-training |
+| | pre-training | Mid-training |
 |---|---|---|
 | **Corpus size** | Trillions of tokens | 100B–1T tokens (10–100× smaller) |
 | **Data mix** | Broad (web, code, books, etc.) | Upsampled: more math, more code, more long-form |
@@ -44,7 +44,7 @@ under-trained.
 ### The Context Extension
 
 One of the main purposes of mid-training is to extend the model's **context
-window**. During pretraining, the model only ever sees 4K or 8K token sequences.
+window**. During pre-training, the model only ever sees 4K or 8K token sequences.
 It has no concept of what a 100K-token document looks like.
 
 Mid-training feeds it progressively longer sequences (16K → 32K → 64K → 128K →
@@ -62,13 +62,13 @@ bootstrap reasoning ability before applying RLVR on top.
 ### Where It Sits
 
 ```text
-1. PRETRAIN      → base model (general language, 4K–8K context)
+1. pre-train      → base model (general language, 4K–8K context)
 2. MID-TRAINING  → sharper math/code, longer context (32K–256K)
 3. SFT           → assistant behavior
 4. DPO / RLHF    → preference alignment
 ```
 
-Some models skip mid-training entirely (if the pretraining mix was already
+Some models skip mid-training entirely (if the pre-training mix was already
 well-tuned). It's most common for models that want long context or strong
 math/code without retraining from scratch.
 
@@ -190,7 +190,7 @@ why it's used *alongside* DPO/RLHF, not instead of them.
 ### The Full Modern Pipeline (2025+)
 
 ```text
-1. PRETRAIN
+1. pre-train
    Random init → next-token prediction over trillions of tokens
    Output: base model
 
@@ -218,7 +218,7 @@ then DPO, then RLVR again).
 
 | Term                   | What it is                                                                                               |
 |------------------------|----------------------------------------------------------------------------------------------------------|
-| **Mid-training**       | A second, shorter pretraining pass on a curated, upsampled corpus                                        |
+| **Mid-training**       | A second, shorter pre-training pass on a curated, upsampled corpus                                        |
 | **Context extension**  | Training on progressively longer sequences to expand the context window                                  |
 | **Synthetic data**     | Model-generated training examples (e.g., reasoning traces)                                               |
 | **RLVR**               | Reinforcement Learning with Verifiable Rewards: reward from an automatic checker, not a reward model     |

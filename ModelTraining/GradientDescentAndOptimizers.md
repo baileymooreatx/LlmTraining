@@ -176,7 +176,7 @@ REPEAT for millions of steps:
     6. Go to step 1
 ```
 
-That loop, running for months on thousands of GPUs, is pretraining.
+That loop, running for months on thousands of GPUs, is pre-training.
 
 ## Quick Reference
 

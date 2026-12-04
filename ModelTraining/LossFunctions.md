@@ -102,7 +102,7 @@ average them:
 Batch loss = (loss₁ + loss₂ + ... + loss₁₀₂₄) / 1024
 ```
 
-A typical pretraining loss for a well-trained LLM hovers around **2.0–2.5** (in
+A typical pre-training loss for a well-trained LLM hovers around **2.0–2.5** (in
 nats, which is what −log gives you when you use natural log). That translates
 to: "on average, the model is about as surprised as if it were choosing
 between ~10 equally likely options" (since e² ≈ 7.4, e²·⁵ ≈ 12).
