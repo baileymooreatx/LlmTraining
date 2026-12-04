@@ -200,5 +200,5 @@ normal.
 
 - Installation downloads: <https://opencode.ai/docs/>
 - ACP and the CLI: <https://opencode.ai/docs/cli/acp/>
-- Sessions and the background service: [opencode-sessions.md](opencode-sessions.md)
-- Project configuration: [opencode-configuration.md](opencode-configuration.md)
+- Sessions and the background service: [opencode-sessions.md](Sessions.md)
+- Project configuration: [opencode-configuration.md](Configuration.md)

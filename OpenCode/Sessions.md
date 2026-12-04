@@ -14,7 +14,7 @@ not inherit context from an existing one, which is why starting fresh for an
 unrelated task is useful.
 
 For where session history and logs are stored locally, see
-[opencode-context.md](opencode-context.md).
+[opencode-context.md](Context.md).
 
 ## Service, clients, and sessions
 
@@ -104,5 +104,5 @@ The leader key is `Ctrl+X` by default and can be changed in the keybindings.
 
 - TUI, sessions, tabs, and commands: <https://opencode.ai/docs/cli/tui/>
 - CLI settings: <https://opencode.ai/docs/cli/config/>
-- Context and compaction: [opencode-context.md](opencode-context.md)
-- Project configuration: [opencode-configuration.md](opencode-configuration.md)
+- Context and compaction: [opencode-context.md](Context.md)
+- Project configuration: [opencode-configuration.md](Configuration.md)

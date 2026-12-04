@@ -57,7 +57,7 @@ Sessions persist and can be reopened after quitting the TUI. Closing a tab
 Sessions are separate, so context from one is not inherited by another.
 
 A local background service owns the session store, so a session outlives the
-client that created it. See [opencode-sessions.md](opencode-sessions.md) for how
+client that created it. See [opencode-sessions.md](Sessions.md) for how
 clients, the service, and sessions relate.
 
 ## Local storage and logs
@@ -92,7 +92,7 @@ are still sent to the configured model provider to generate responses.
 ## References
 
 - TUI, sessions, and commands: <https://opencode.ai/docs/cli/tui/>
-- Sessions and command reference: [opencode-sessions.md](opencode-sessions.md)
+- Sessions and command reference: [opencode-sessions.md](Sessions.md)
 - Compaction: <https://opencode.ai/docs/compaction/>
 - Troubleshooting, logs, and database location: <https://opencode.ai/docs/troubleshooting/>
 - Configuration: <https://opencode.ai/docs/config/>

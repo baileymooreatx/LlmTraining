@@ -151,4 +151,4 @@ against the config file directory, and `~/` resolves from your home directory.
 - Instructions and `AGENTS.md`: <https://opencode.ai/docs/instructions/>
 - Configuration and precedence: <https://opencode.ai/docs/config/>
 - Policies: <https://opencode.ai/docs/policies/>
-- Context, sessions, and compaction: [opencode-context.md](opencode-context.md)
+- Context, sessions, and compaction: [opencode-context.md](Context.md)
