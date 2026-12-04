@@ -2,9 +2,9 @@
 
 > **File 1 of 13** · [Next: Weights and Forward Pass →](WeightsAndForwardPass.md)
 
-LLM training is a **multi-stage process** that transforms a neural network from
-random parameters into a capable language model. The core pipeline has three
-main phases:
+LLM training is a **multi-stage process** that transforms a 
+[neural network](NeuralNetwork.md) from random parameters into a capable 
+language model. The core pipeline has three main phases:
 
 | **Phase**                                                    | **What happens**                                                                                                                                                                                     | **Data used**                                                         |
 |:-------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------|
