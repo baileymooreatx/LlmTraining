@@ -94,12 +94,12 @@ variants prevents the model from drifting too far from its SFT starting point.
 
 Pretraining consumes **98–99%** of the total compute budget. SFT and alignment
 together use the remaining 1–2%, which is why open-weight releases are
-feasible — the expensive part is done, and users can do their own cheap
+feasible. The expensive part is done, and users can do their own cheap
 fine-tuning on top.
 
-The overall picture: pretraining builds *knowledge*, SFT builds *behavior*, and
-alignment builds *judgment*. Each stage reuses the same fundamental mechanism —
-adjusting weights via gradient descent — but on different data with different
+The overall picture: pre-training builds *knowledge*, SFT builds *behavior*, and
+alignment builds *judgment*. Each stage reuses the same fundamental mechanism,
+adjusting weights via gradient descent, but on different data with different
 objectives.
 
 > **Next up:** [Weights and Forward Pass →](WeightsAndForwardPass.md)  
