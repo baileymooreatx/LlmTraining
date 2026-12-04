@@ -28,6 +28,73 @@ main phases:
   millions of GPU-hours, making it one of the most expensive ML tasks in
   existence.
 
+## Stages
+
 The overall flow is: **Raw text → Clean & tokenize → Pre-train (next-token
 prediction) → Fine-tune (instruction following) → RLHF (human alignment) →
 Deploy.**
+
+Training an LLM means repeatedly adjusting billions of [weights](Weights.md) so
+the model's predictions get progressively better. The process has several
+sequential stages.
+
+### 1. Data Collection & Cleaning
+
+Raw text is scraped from the web, books, code repositories, and academic papers.
+It's then deduplicated, filtered for quality (often using a classifier), and
+split into a domain mix. For example, Llama 3's pretraining mix was roughly 50%
+general knowledge, 25% math/reasoning, 17% code, 8% multilingual.
+
+### 2. Pretraining
+
+The model's core task is **next-token prediction**: given a sequence of tokens,
+predict the next one. This is repeated over trillions of tokens (Llama 3 405B
+used ~15 trillion), with a gradient-descent loop:   
+
+forward pass → compute loss → backpropagate → update weights
+
+- **Scale:** 2,000–16,000+ interconnected GPUs for months
+- **Result:** a "base model" that can continue any text coherently but won't
+  follow instructions. Ask it to summarize, and it may just keep writing the
+  document.  
+
+### 3. Mid-Training (newer, ~2024 onward)
+
+A relatively new stage inserted between pretraining and post-training. The model
+is fed a smaller, higher-quality corpus (upweighted math, code, long documents)
+using the same next-token loss but at a decaying learning rate. This sharpens
+domain skills and extends context to 128K–256K tokens. Llama 4 uses synthetic
+reasoning data here.
+
+### 4. Supervised Fine-Tuning (SFT)
+
+The model is trained on 50K–200K human-written (instruction → ideal response)
+pairs. The loss is computed only on the response tokens, teaching the model the
+*format* of being an assistant: answering questions, following structure,
+refusing harmful requests.  
+
+### 5. Alignment / Preference Optimization
+
+This is where the model learns what humans *prefer*, not just what's
+grammatically correct. Several methods exist:
+
+| Method                                          | How it works                                                                    | Trade-off                                                        |
+|-------------------------------------------------|---------------------------------------------------------------------------------|------------------------------------------------------------------|
+| **RLHF** ([PPO](ProximalPolicyOptimization.md)) | Train a reward model on human comparisons → use RL to maximize that reward      | Most flexible but requires 4 models in GPU memory simultaneously |
+| **DPO**                                         | Directly optimize on (chosen, rejected) pairs; no separate reward model         | Simpler, now dominant in open-source training                    |
+| **RLVR**                                        | Reward comes from an automatic verifier (unit test, proof checker, math answer) | Best for math/code; enabled DeepSeek-R1's emergent reasoning     |
+
+A KL-divergence penalty in all RL variants prevents the model from drifting too
+far from its SFT starting point.
+
+## Cost Distribution
+
+Pretraining consumes **98–99%** of the total compute budget. SFT and alignment
+together use the remaining 1–2%, which is why open-weight releases are
+feasible — the expensive part is done, and users can do their own cheap
+fine-tuning on top.
+
+The overall picture: pretraining builds *knowledge*, SFT builds *behavior*, and
+alignment builds *judgment*. Each stage reuses the same fundamental mechanism —
+adjusting weights via gradient descent — but on different data with different
+objectives.
