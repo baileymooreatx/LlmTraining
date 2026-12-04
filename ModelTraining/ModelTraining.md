@@ -1,14 +1,16 @@
-# Model Training
+# Model Training  
+
+> **File 1 of 13** · [Next: Weights and Forward Pass →](WeightsAndForwardPass.md)
 
 LLM training is a **multi-stage process** that transforms a neural network from
 random parameters into a capable language model. The core pipeline has three
 main phases:
 
-| **Phase**                                         | **What happens**                                                                                                                                                                                     | **Data used**                                                         |
-|:--------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------|
-| Pre-training                                      | The model learns to **predict the next token** in a sequence via self-supervised learning. It acquires grammar, facts, reasoning patterns, and world knowledge.                                      | Trillions of tokens from books, web pages, code repos, articles, etc. |
-| Supervised Fine-Tuning (SFT)                      | The pre-trained model is trained on curated prompt–response pairs so it learns to **follow instructions** and act as an assistant rather than just continuing text.                                  | Tens of thousands to hundreds of thousands of high-quality examples   |
-| Reinforcement Learning from Human Feedback (RLHF) | A **reward model** is trained on human rankings of responses, then used to fine-tune the LLM (often via PPO) to produce outputs that are more **helpful, safe, and aligned** with human preferences. | Human preference rankings / verifiable rewards                        |
+| **Phase**                                                    | **What happens**                                                                                                                                                                                     | **Data used**                                                         |
+|:-------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------|
+| [Pre-training](Pretraining.md)                               | The model learns to **predict the next token** in a sequence via self-supervised learning. It acquires grammar, facts, reasoning patterns, and world knowledge.                                      | Trillions of tokens from books, web pages, code repos, articles, etc. |
+| [Supervised Fine-Tuning](SupervisedFineTuning.md) (SFT)      | The pre-trained model is trained on curated prompt–response pairs so it learns to **follow instructions** and act as an assistant rather than just continuing text.                                  | Tens of thousands to hundreds of thousands of high-quality examples   |
+| [Reinforcement Learning from Human Feedback](RLHF.md) (RLHF) | A **reward model** is trained on human rankings of responses, then used to fine-tune the LLM (often via PPO) to produce outputs that are more **helpful, safe, and aligned** with human preferences. | Human preference rankings / verifiable rewards                        |
 
 **Key technical details:**
 
@@ -78,11 +80,11 @@ refusing harmful requests.
 This is where the model learns what humans *prefer*, not just what's
 grammatically correct. Several methods exist:
 
-| Method                                          | How it works                                                                    | Trade-off                                                        |
-|-------------------------------------------------|---------------------------------------------------------------------------------|------------------------------------------------------------------|
-| **RLHF** ([PPO](ProximalPolicyOptimization.md)) | Train a reward model on human comparisons → use RL to maximize that reward      | Most flexible but requires 4 models in GPU memory simultaneously |
-| **DPO**                                         | Directly optimize on (chosen, rejected) pairs; no separate reward model         | Simpler, now dominant in open-source training                    |
-| **RLVR**                                        | Reward comes from an automatic verifier (unit test, proof checker, math answer) | Best for math/code; enabled DeepSeek-R1's emergent reasoning     |
+| Method                                                | How it works                                                                    | Trade-off                                                        |
+|------------------------------------------------------------|---------------------------------------------------------------------------------|------------------------------------------------------------------|
+| **[RLHF](RLHF.md)** ([PPO](ProximalPolicyOptimization.md)) | Train a reward model on human comparisons → use RL to maximize that reward      | Most flexible but requires 4 models in GPU memory simultaneously |
+| **[DPO](DirectPreferenceOptimization.md)**   | Directly optimize on (chosen, rejected) pairs; no separate reward model         | Simpler, now dominant in open-source training                    |
+| **[RLVR](MidTrainingAndRLVR.md)**                          | Reward comes from an automatic verifier (unit test, proof checker, math answer) | Best for math/code; enabled DeepSeek-R1's emergent reasoning     |
 
 A KL-divergence penalty in all RL variants prevents the model from drifting too
 far from its SFT starting point.
@@ -98,3 +100,6 @@ The overall picture: pretraining builds *knowledge*, SFT builds *behavior*, and
 alignment builds *judgment*. Each stage reuses the same fundamental mechanism —
 adjusting weights via gradient descent — but on different data with different
 objectives.
+
+> **Next up:** [Weights and Forward Pass →](WeightsAndForwardPass.md)  
+> how the model works  
