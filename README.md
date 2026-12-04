@@ -14,6 +14,6 @@ My about Large Language Models (LLMs)
 This repository was created to house a practical roadmap to learn to use LLMs 
 to facilitate automation.  
 
-Start with [Roadmap](RoadMap.md) for the high level plan.  
-[Calendar](Calendar.md) provides a timeline for learning.  
-[Projects](Projects.md) describes each project on the roadmap.  
+Start with [Roadmap](LearnLlmEmpoweredAutomation/RoadMap.md) for the high level plan.  
+[Calendar](LearnLlmEmpoweredAutomation/Calendar.md) provides a timeline for learning.  
+[Projects](LearnLlmEmpoweredAutomation/Projects.md) describes each project on the roadmap.  
