@@ -8,8 +8,8 @@ It's how the model actually gets "rewarded" for writing things humans prefer.
 
 In Reinforcement Learning (RL) terms, the LLM is the **policy** (the thing
 making decisions). Each "action" is generating a token. The "reward" comes from
-a **reward model**, a separate small neural network trained on human 
-preference data ("response A is better than response B").
+a **reward model**, a separate small [neural network](NeuralNetwork.md) trained 
+on human preference data ("response A is better than response B").
 
 ## The Core Problem PPO Solves
 

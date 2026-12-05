@@ -78,9 +78,9 @@ math/code without retraining from scratch.
 
 ### The Core Idea
 
-In RLHF, the reward comes from a **reward model** — a neural network trained on
-human preferences. That reward model is approximate, noisy, and can be "hacked"
-(the model learns to game it).
+In RLHF, the reward comes from a **reward model**, a 
+[neural network](NeuralNetwork.md) trained on human preferences. That reward 
+model is approximate, noisy, and can be "hacked" (the model learns to game it).
 
 RLVR replaces the reward model with an **automatic verifier**: a program that
 can check whether the answer is correct with no ambiguity.

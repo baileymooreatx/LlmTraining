@@ -1,6 +1,6 @@
 # Weights
 
-> **File 2 of 2** · [← Back: NeuralNetwork.md](NeuralNetwork.md)  
+> **File 2 of 2** · [← Back: Neural Network](NeuralNetwork.md)  
 
 In a neural network, **weights** are the numerical parameters that determine how
 strongly one neuron's output affects the next. They are the model's learned

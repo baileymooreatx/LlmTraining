@@ -75,8 +75,9 @@ that rule. It found it through trial and error.
 
 ## How It Connects to What You Already Know
 
-If the agent's "brain" is a neural network (and in modern RL, it always is),
-then the weight updates work the **same way** as in pretraining:
+If the agent's "brain" is a [neural network](NeuralNetwork.md) (and in modern 
+RL, it always is), then the weight updates work the **same way** as in 
+pre-training:
 
 ```text
 1. FORWARD PASS: feed the state through the network → get an action

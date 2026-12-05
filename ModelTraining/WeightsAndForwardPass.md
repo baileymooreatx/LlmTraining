@@ -5,10 +5,10 @@
 
 ## What a Neural Network Actually Is
 
-A neural network is a **function made of numbers**. You feed in numbers (tokens,
-pixels, etc.), and it spits out numbers (a probability distribution over the
-next token, a class label, etc.). The "brain" of the function is a set of
-**parameters** — the weights and biases.
+A [neural network](NeuralNetwork.md) is a **function made of numbers**. You feed 
+in numbers (tokens, pixels, etc.), and it spits out numbers (a probability 
+distribution over the next token, a class label, etc.). The "brain" of the 
+function is a set of **parameters** — the weights and biases.
 
 There is no logic, no if/else, no rules. Just arithmetic: multiply, add, clamp.
 Everything the model "knows" is encoded in the specific values of those numbers.

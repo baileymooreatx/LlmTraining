@@ -38,11 +38,11 @@ dy/dt = (dy/dx) × (dx/dt)
 "The rate at which y changes with respect to t is the rate at which y changes
 with respect to x, times the rate at which x changes with respect to t."
 
-In a neural network, the loss depends on the output, the output depends on the
-last layer's weights, the last layer depends on the second-to-last layer's
-weights, and so on. The chain rule lets you decompose "how does the loss change
-if I wiggle weight #4,891,203 in layer 3?" into a product of small, local
-pieces:
+In a [neural network](NeuralNetwork.md), the loss depends on the output, the 
+output depends on the last layer's weights, the last layer depends on the 
+second-to-last layer's weights, and so on. The chain rule lets you decompose 
+"how does the loss change if I wiggle weight #4,891,203 in layer 3?" into a 
+product of small, local pieces:
 
 ```text
 d(loss)/d(w in layer 3) = d(loss)/d(output) × d(output)/d(layer 4) × d(layer 4)/d(layer 3) × d(layer 3)/d(w)
