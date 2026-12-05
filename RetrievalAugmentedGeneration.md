@@ -1,4 +1,19 @@
-## Retrieval-Augmented Generation (RAG)
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Retrieval-Augmented Generation (RAG)](#retrieval-augmented-generation-rag)
+  - [The Problem It Solves](#the-problem-it-solves)
+  - [The Pipeline](#the-pipeline)
+    - [Phase 1: Indexing (done once, then on document changes)](#phase-1-indexing-done-once-then-on-document-changes)
+    - [Phase 2: Query time (every user question)](#phase-2-query-time-every-user-question)
+  - [How It Connects to What You Already Know](#how-it-connects-to-what-you-already-know)
+  - [The Key Tradeoff vs. Fine-Tuning](#the-key-tradeoff-vs-fine-tuning)
+  - [The Quality Bottleneck](#the-quality-bottleneck)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+# Retrieval-Augmented Generation (RAG)
 
 The one-sentence version: **before the model answers, you look up relevant
 passages from your own documents and paste them into the prompt.**
