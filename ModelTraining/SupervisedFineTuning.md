@@ -182,6 +182,9 @@ the next files.
    Repeat until behavior is satisfactory.
 ```
 
+SFT as described here updates all weights. In practice, you often update only a 
+small fraction using [Low-Rank Adaptation](LowRankAdaptation.md) (LoRA).
+
 ## Quick Reference
 
 | Term                          | What it is                                                           |

@@ -130,8 +130,8 @@ a solution.
 ### GRPO (Group Relative Policy Optimization)
 
 GRPO (2024, used by DeepSeek-R1) is the RL algorithm most commonly paired with
-RLVR. It's simpler than PPO because it **eliminates the value/critic model**
-entirely.
+RLVR. It's simpler than [PPO](ProximalPolicyOptimization.md) because it 
+**eliminates the value/critic model** entirely.
 
 The idea: for each problem, you generate K responses. Some are correct (reward =
 1), some are wrong (reward = 0). The **advantage** for each response is just:
@@ -214,6 +214,16 @@ why it's used *alongside* DPO/RLHF, not instead of them.
 
 Steps 4 and 5 can be done in either order, or iteratively (a few rounds of RLVR,
 then DPO, then RLVR again).
+
+The training loops described here update all weights. In practice, you often 
+update only a small fraction using [Low-Rank Adaptation](LowRankAdaptation.md) 
+(LoRA).
+
+> Note: LoRA is more natural for RLVR than for mid-training. Mid-training is 
+> changing the model's knowledge (upweighting math, extending context), which 
+> tends to require full fine-tuning. RLVR is changing the model's behavior 
+> (learn to reason step-by-step), which is exactly the kind of narrow, low-rank 
+> delta that LoRA handles well.  
 
 ## Quick Reference
 

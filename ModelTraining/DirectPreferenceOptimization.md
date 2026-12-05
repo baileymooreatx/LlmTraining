@@ -200,9 +200,13 @@ In practice, this means:
 3. DPO          → preference-aligned model (the "chat" model)
 ```
 
-That's the entire pipeline for most modern open-weight models. No RLHF, no
-reward model, no PPO. Just three stages of supervised learning with different
-data and different loss functions.
+DPO as described here updates all weights. In practice, you often update only a
+small fraction using [Low-Rank Adaptation](LowRankAdaptation.md) (LoRA).  
+  
+That's the entire pipeline for most modern open-weight models. No 
+[RLHF](RLHF.md), no reward model, no [PPO](ProximalPolicyOptimization.md). Just 
+three stages of supervised learning with different data and different loss 
+functions.
 
 ## Quick Reference
 
