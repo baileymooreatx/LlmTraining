@@ -128,7 +128,7 @@ term.
 
 ## Why It's Simpler Than RLHF
 
-|                               | RLHF (PPO)                                                                            | DPO                                                    |
+|                               | [RLHF](RLHF.md) ([PPO](ProximalPolicyOptimization.md))                                | DPO                                                    |
 |-------------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------|
 | **Models in memory**          | 4 (policy, reference, reward, critic)                                                 | 2 (policy + frozen reference)                          |
 | **Training data**             | Generated online (model samples new responses every step)                             | Fixed offline dataset (pre-collected preference pairs) |

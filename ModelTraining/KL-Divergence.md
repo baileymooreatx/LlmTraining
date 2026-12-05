@@ -77,11 +77,11 @@ punishes staying in known territory.
 
 ## Where It's Used in the Pipeline
 
-| File                      | How KL appears                                                               |
-|---------------------------|------------------------------------------------------------------------------|
-| **RLHF.md**               | Subtracted from the reward in PPO: `adjusted_reward = reward − β × KL(policy || reference)` |
-| **DPO.md**                | Baked into the loss formula as the β hyperparameter (the "anchor" strength)  |
-| **MidTrainingAndRLVR.md** | Not used (the verifier is binary; there's no distribution to compare)        |
+| Step                                                            | How KL appears                                                                                                                 |
+|-----------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| [RLHF](RLHF.md)                                                 | Subtracted from the reward in [PPO](ProximalPolicyOptimization.md): `adjusted_reward = reward − β × KL(policy \|\| reference)` |
+| [DirectPreferenceOptimization](DirectPreferenceOptimization.md) | Baked into the loss formula as the β hyperparameter (the "anchor" strength)                                                    |
+| [DirectPreferenceOptimization](MidTrainingAndRLVR.md)           | Not used (the verifier is binary; there's no distribution to compare)                                                          |
 
 ## The "Leash" Intuition
 

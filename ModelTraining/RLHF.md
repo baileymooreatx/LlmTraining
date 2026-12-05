@@ -71,10 +71,10 @@ from the reward model.
 
 This is where it gets expensive and fragile.
 
-## PPO (Proximal Policy Optimization)
+## Proximal Policy Optimization (PPO)
 
-PPO is the specific RL algorithm used in the standard RLHF pipeline. The name is
-intimidating but the core idea is simple:
+[PPO](ProximalPolicyOptimization.md) is the specific RL algorithm used in the 
+standard RLHF pipeline. The name is intimidating but the core idea is simple:
 
 > "Take a step in the direction that increases reward, but don't take too big a
 > step."

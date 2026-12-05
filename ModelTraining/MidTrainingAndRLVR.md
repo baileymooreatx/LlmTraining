@@ -1,7 +1,6 @@
 # Mid-Training and RLVR
 
-> **File 12 of 14** · [← Back: Direct Preference 
-> Optimization](DirectPreferenceOptimization.md) 
+> **File 12 of 14** · [← Back: Direct Preference Optimization](DirectPreferenceOptimization.md) 
 > · [Next: Evaluation and Safety →](EvaluationAndSafety.md)
 
 ## Two New Stages
@@ -25,7 +24,8 @@ learning rate**. It's essentially "pre-training part 2" with a curated diet.
 
 ### Why It Exists
 
-pre-training is a one-shot event. If your pre-training corpus was 60% web text and
+pre-training is a one-shot event. If your pre-training corpus was 60% web text
+and
 10% code, but you later realize you need more math and longer documents, you
 can't just "add more code" — you'd have to retrain from scratch. Mid-training is
 the compromise: a shorter, cheaper second pass that upweights the domains you
@@ -33,19 +33,20 @@ under-trained.
 
 ### What's Different from pre-training
 
-| | pre-training | Mid-training |
-|---|---|---|
-| **Corpus size** | Trillions of tokens | 100B–1T tokens (10–100× smaller) |
-| **Data mix** | Broad (web, code, books, etc.) | Upsampled: more math, more code, more long-form |
-| **Learning rate** | Peak 3e-4, cosine decay | Starts lower (e.g., 1e-4), decays to 0 |
-| **Context length** | 4K–8K tokens | Extended to 32K–128K–256K tokens |
-| **Goal** | Build general language ability | Sharpen specific domains; extend context |
-| **Cost** | 98–99% of total compute | ~1–2% of total compute |
+|                    | pre-training                   | Mid-training                                    |
+|--------------------|--------------------------------|-------------------------------------------------|
+| **Corpus size**    | Trillions of tokens            | 100B–1T tokens (10–100× smaller)                |
+| **Data mix**       | Broad (web, code, books, etc.) | Upsampled: more math, more code, more long-form |
+| **Learning rate**  | Peak 3e-4, cosine decay        | Starts lower (e.g., 1e-4), decays to 0          |
+| **Context length** | 4K–8K tokens                   | Extended to 32K–128K–256K tokens                |
+| **Goal**           | Build general language ability | Sharpen specific domains; extend context        |
+| **Cost**           | 98–99% of total compute        | ~1–2% of total compute                          |
 
 ### The Context Extension
 
 One of the main purposes of mid-training is to extend the model's **context
-window**. During pre-training, the model only ever sees 4K or 8K token sequences.
+window**. During pre-training, the model only ever sees 4K or 8K token
+sequences.
 It has no concept of what a 100K-token document looks like.
 
 Mid-training feeds it progressively longer sequences (16K → 32K → 64K → 128K →
@@ -73,7 +74,7 @@ Some models skip mid-training entirely (if the pre-training mix was already
 well-tuned). It's most common for models that want long context or strong
 math/code without retraining from scratch.
 
-## Reinforcement Learning with Verifiable Rewards (RLVR)  
+## Reinforcement Learning with Verifiable Rewards (RLVR)
 
 ### The Core Idea
 
@@ -130,7 +131,7 @@ a solution.
 ### GRPO (Group Relative Policy Optimization)
 
 GRPO (2024, used by DeepSeek-R1) is the RL algorithm most commonly paired with
-RLVR. It's simpler than [PPO](ProximalPolicyOptimization.md) because it 
+RLVR. It's simpler than [PPO](ProximalPolicyOptimization.md) because it
 **eliminates the value/critic model** entirely.
 
 The idea: for each problem, you generate K responses. Some are correct (reward =
@@ -215,31 +216,31 @@ why it's used *alongside* DPO/RLHF, not instead of them.
 Steps 4 and 5 can be done in either order, or iteratively (a few rounds of RLVR,
 then DPO, then RLVR again).
 
-The training loops described here update all weights. In practice, you often 
-update only a small fraction using [Low-Rank Adaptation](LowRankAdaptation.md) 
+The training loops described here update all weights. In practice, you often
+update only a small fraction using [Low-Rank Adaptation](LowRankAdaptation.md)
 (LoRA).
 
-> Note: LoRA is more natural for RLVR than for mid-training. Mid-training is 
-> changing the model's knowledge (upweighting math, extending context), which 
-> tends to require full fine-tuning. RLVR is changing the model's behavior 
-> (learn to reason step-by-step), which is exactly the kind of narrow, low-rank 
-> delta that LoRA handles well.  
+> Note: LoRA is more natural for RLVR than for mid-training. Mid-training is
+> changing the model's knowledge (upweighting math, extending context), which
+> tends to require full fine-tuning. RLVR is changing the model's behavior
+> (learn to reason step-by-step), which is exactly the kind of narrow, low-rank
+> delta that LoRA handles well.
 
 ## Quick Reference
 
-| Term                   | What it is                                                                                               |
-|------------------------|----------------------------------------------------------------------------------------------------------|
-| **Mid-training**       | A second, shorter pre-training pass on a curated, upsampled corpus                                        |
-| **Context extension**  | Training on progressively longer sequences to expand the context window                                  |
-| **Synthetic data**     | Model-generated training examples (e.g., reasoning traces)                                               |
-| **RLVR**               | Reinforcement Learning with Verifiable Rewards: reward from an automatic checker, not a reward model     |
-| **Verifier**           | A program that checks correctness (unit tests, answer matching, proof checker)                           |
-| **GRPO**               | Group Relative Policy Optimization: PPO without the critic model; uses group average as baseline         |
-| **K samples**          | The number of responses generated per problem (typically 4–16)                                           |
-| **Advantage**          | How much better/worse a response is compared to the group average                                        |
-| **Emergent reasoning** | The model spontaneously develops chain-of-thought because it's useful for getting verified answers right |
-| **Domain specificity** | RLVR improves verifiable tasks (math, code) but not open-ended quality                                   |
+| Term                   | What it is                                                                                                                        |
+|------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| **Mid-training**       | A second, shorter pre-training pass on a curated, upsampled corpus                                                                |
+| **Context extension**  | Training on progressively longer sequences to expand the context window                                                           |
+| **Synthetic data**     | Model-generated training examples (e.g., reasoning traces)                                                                        |
+| **RLVR**               | Reinforcement Learning with Verifiable Rewards: reward from an automatic checker, not a reward model                              |
+| **Verifier**           | A program that checks correctness (unit tests, answer matching, proof checker)                                                    |
+| **GRPO**               | Group Relative Policy Optimization: [PPO](ProximalPolicyOptimization.md) without the critic model; uses group average as baseline |
+| **K samples**          | The number of responses generated per problem (typically 4–16)                                                                    |
+| **Advantage**          | How much better/worse a response is compared to the group average                                                                 |
+| **Emergent reasoning** | The model spontaneously develops chain-of-thought because it's useful for getting verified answers right                          |
+| **Domain specificity** | RLVR improves verifiable tasks (math, code) but not open-ended quality                                                            |
 
 > **Next up:** [Evaluation and Safety →](EvaluationAndSafety.md)  
-> How you know the model actually works, and how you make sure it doesn't do 
+> How you know the model actually works, and how you make sure it doesn't do
 > harm.
