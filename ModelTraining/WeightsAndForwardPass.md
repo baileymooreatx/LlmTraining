@@ -56,7 +56,7 @@ Input → [Layer 1]  →   [Layer 2] → ... → [Layer N] → Output
 
 The **forward pass** is just: feed the input into layer 1, take its output, feed
 it into layer 2, and so on until you reach the final output. No feedback, no
-loops — it's a one-way pipeline.
+loops. It's a one-way pipeline.
 
 For an LLM specifically:
 
@@ -73,7 +73,7 @@ That's the entire forward pass. One direction, no backtracking.
 
 ## Activation Functions
 
-Without a non-linear activation, stacking layers is mathematically pointless — N
+Without a non-linear activation, stacking layers is mathematically pointless. N
 layers of linear transforms collapse into a single linear transform. The
 activation function breaks that linearity.
 
