@@ -75,7 +75,7 @@ That's the entire forward pass. One direction, no backtracking.
 
 Without a non-linear activation, stacking layers is mathematically pointless. N
 layers of linear transforms collapse into a single linear transform. The
-activation function breaks that linearity.
+[activation function](ActivationFunctions.md) breaks that linearity.
 
 ### ReLU (Rectified Linear Unit)
 
@@ -117,7 +117,7 @@ Layer 96: "This is a cat"
 More layers = more compositional steps = more complex patterns the network can
 represent. But depth only helps if gradients can flow back through all those
 layers during training (which is what ReLU and other non-saturating activations
-enable — see [Backpropagation.md](./Backpropagation.md)).
+enable. This is discussed in [Backpropagation](Backpropagation.md)).
 
 ## What the Forward Pass Produces (for an LLM)
 
