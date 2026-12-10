@@ -1,6 +1,23 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Loss Functions](#loss-functions)
+  - [The Problem](#the-problem)
+  - [Mean Squared Error (MSE) — the simplest case](#mean-squared-error-mse--the-simplest-case)
+  - [Cross-Entropy — the loss for LLMs](#cross-entropy--the-loss-for-llms)
+    - [Concrete examples](#concrete-examples)
+    - [Why not just use MSE here?](#why-not-just-use-mse-here)
+  - [What the loss number actually means](#what-the-loss-number-actually-means)
+  - [How the loss feeds into training](#how-the-loss-feeds-into-training)
+  - [Quick Reference](#quick-reference)
+  - [The One-Sentence Summary](#the-one-sentence-summary)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Loss Functions
 
-> **File 3 of 14** · [← Back: Activation Functions →](ActivationFunctions.md) 
+> **File 3 of 15** · [← Back: Activation Functions →](ActivationFunctions.md) 
 > · [Next: Backpropagation →](Backpropagation.md)
 
 ## The Problem

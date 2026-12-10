@@ -1,6 +1,25 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Reinforcement Learning from Human Feedback (RLHF)](#reinforcement-learning-from-human-feedback-rlhf)
+  - [The Problem](#the-problem)
+  - [The Two-Phase Process](#the-two-phase-process)
+    - [Phase 1: Train the Reward Model](#phase-1-train-the-reward-model)
+    - [Phase 2: Train the Policy with RL](#phase-2-train-the-policy-with-rl)
+  - [Proximal Policy Optimization (PPO)](#proximal-policy-optimization-ppo)
+  - [The KL Penalty](#the-kl-penalty)
+  - [Why Four Models Are in GPU Memory](#why-four-models-are-in-gpu-memory)
+  - [The "Alignment Tax"](#the-alignment-tax)
+  - [The Full Pipeline (End to End)](#the-full-pipeline-end-to-end)
+  - [How It Compares to What Came Before](#how-it-compares-to-what-came-before)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Reinforcement Learning from Human Feedback (RLHF)
 
-> **File 10 of 14** · [← Back: Reinforcement 
+> **File 10 of 15** · [← Back: Reinforcement 
 > Learning.md](ReinforcementLearning.md)
 > · [Next: Direct Preference Optimization →](DirectPreferenceOptimization.md)
 

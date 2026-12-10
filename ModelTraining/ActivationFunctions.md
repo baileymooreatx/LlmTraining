@@ -1,6 +1,29 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Activation Functions](#activation-functions)
+  - [The Problem: Why You Need One](#the-problem-why-you-need-one)
+  - [The Old Defaults: Sigmoid and Tanh](#the-old-defaults-sigmoid-and-tanh)
+    - [Sigmoid](#sigmoid)
+    - [Tanh](#tanh)
+  - [The Vanishing Gradient Problem](#the-vanishing-gradient-problem)
+  - [ReLU: The Fix](#relu-the-fix)
+    - [The derivative](#the-derivative)
+    - [The tradeoff](#the-tradeoff)
+    - [Why it was a breakthrough](#why-it-was-a-breakthrough)
+  - [What Modern LLMs Actually Use](#what-modern-llms-actually-use)
+    - [GELU (Gaussian Error Linear Unit)](#gelu-gaussian-error-linear-unit)
+    - [SwiGLU (used in Llama)](#swiglu-used-in-llama)
+    - [The practical takeaway](#the-practical-takeaway)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Activation Functions
 
-> **File 3 of 14** · [← Back: Weights and Forward Pass →](WeightsAndForwardPass.md)
+> **File 3 of 15** · [← Back: Weights and Forward Pass 
+> →](WeightsAndForwardPass.md)
 > · [Next: Loss Functions →](LossFunctions.md)
 
 ## The Problem: Why You Need One

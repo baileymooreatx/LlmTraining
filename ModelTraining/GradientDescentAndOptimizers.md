@@ -1,6 +1,26 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Gradient Descent and Optimizers](#gradient-descent-and-optimizers)
+  - [The One-Line Summary](#the-one-line-summary)
+  - [The Basic Update Rule](#the-basic-update-rule)
+    - [What the learning rate does](#what-the-learning-rate-does)
+  - [The Problem with Plain Gradient Descent](#the-problem-with-plain-gradient-descent)
+  - [SGD with Momentum](#sgd-with-momentum)
+  - [Adam (Adaptive Moment Estimation)](#adam-adaptive-moment-estimation)
+    - [What the division by √v does](#what-the-division-by-%E2%88%9Av-does)
+    - [The "moments" name](#the-moments-name)
+  - [AdamW (the actual default)](#adamw-the-actual-default)
+  - [Learning Rate Schedules](#learning-rate-schedules)
+  - [The Full Training Loop (Putting It All Together)](#the-full-training-loop-putting-it-all-together)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Gradient Descent and Optimizers
 
-> **File 5 of 14** · [← Back: Backpropagation](Backpropagation.md) 
+> **File 5 of 15** · [← Back: Backpropagation](Backpropagation.md) 
 > · [Next: Tokenization and Data →](TokenizationAndData.md)
 
 ## The One-Line Summary

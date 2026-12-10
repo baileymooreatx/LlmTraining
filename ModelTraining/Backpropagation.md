@@ -1,6 +1,25 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Backpropagation](#backpropagation)
+  - [The Problem](#the-problem)
+  - [The Tool: The Chain Rule](#the-tool-the-chain-rule)
+  - [A Worked Example (2-Layer Network)](#a-worked-example-2-layer-network)
+    - [Step 1: Forward pass (compute the output)](#step-1-forward-pass-compute-the-output)
+    - [Step 2: Compute the loss](#step-2-compute-the-loss)
+    - [Step 3: Backpropagate (compute the gradient for every weight)](#step-3-backpropagate-compute-the-gradient-for-every-weight)
+    - [Step 4: Summary of all gradients](#step-4-summary-of-all-gradients)
+  - [Why "Backwards"?](#why-backwards)
+  - [The "Foggy Valley" Intuition](#the-foggy-valley-intuition)
+  - [What Backpropagation Does NOT Do](#what-backpropagation-does-not-do)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Backpropagation
 
-> **File 4 of 14** · [← Back: Loss Functions](LossFunctions.md) 
+> **File 4 of 15** · [← Back: Loss Functions](LossFunctions.md) 
 > · [Next: Gradient Descent And Optimizers →](GradientDescentAndOptimizers.md)
 
 ## The Problem

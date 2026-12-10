@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Weights](#weights)
+  - [What a weight actually is](#what-a-weight-actually-is)
+  - [What a layer is](#what-a-layer-is)
+  - [What a forward pass is](#what-a-forward-pass-is)
+  - [Why the activation function matters](#why-the-activation-function-matters)
+  - [Why depth gives you power](#why-depth-gives-you-power)
+  - [The one thing to remember](#the-one-thing-to-remember)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Weights
 
 > **File 2 of 2** · [← Back: Neural Network](NeuralNetwork.md)  

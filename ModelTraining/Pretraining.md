@@ -1,6 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Pre-training](#pre-training)
+  - [The Task](#the-task)
+  - [Why This Simple Task Teaches So Much](#why-this-simple-task-teaches-so-much)
+  - [The Training Loop (Step by Step)](#the-training-loop-step-by-step)
+  - [Scale](#scale)
+  - [What You Get: A "Base Model"](#what-you-get-a-base-model)
+  - [What Happens to the Weights During Training](#what-happens-to-the-weights-during-training)
+  - [Why Pretraining Is So Expensive (and Why You Only Do It Once)](#why-pretraining-is-so-expensive-and-why-you-only-do-it-once)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Pre-training
 
-> **File 7 of 14** · [← Back: Tokenization and Data](TokenizationAndData.md) · 
+> **File 7 of 15** · [← Back: Tokenization and Data](TokenizationAndData.md) · 
 > [Next: Supervised Fine Tuning →](SupervisedFineTuning.md)
 
 ## The Task

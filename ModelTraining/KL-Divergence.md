@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [KL-Divergence](#kl-divergence)
+  - [The Formula](#the-formula)
+  - [A Worked Example](#a-worked-example)
+  - [Why It's Asymmetric](#why-its-asymmetric)
+  - [Where It's Used in the Pipeline](#where-its-used-in-the-pipeline)
+  - [The "Leash" Intuition](#the-leash-intuition)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # KL-Divergence
 
 Kullback-Leibler divergence (KL-divergence) measures **how different two

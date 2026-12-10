@@ -1,7 +1,34 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Evaluation and Safety](#evaluation-and-safety)
+  - [Why This File Exists](#why-this-file-exists)
+  - [Benchmarks: Standardized Tests](#benchmarks-standardized-tests)
+    - [The Current Landscape (as of 2026)](#the-current-landscape-as-of-2026)
+    - [The Saturation Problem](#the-saturation-problem)
+    - [The Contamination Problem](#the-contamination-problem)
+    - [What Benchmarks Can't Tell You](#what-benchmarks-cant-tell-you)
+  - [Held-Out Evaluation Sets](#held-out-evaluation-sets)
+  - [Red-Teaming](#red-teaming)
+    - [What They Look For](#what-they-look-for)
+    - [How It Works in Practice](#how-it-works-in-practice)
+    - [Why It's Ongoing](#why-its-ongoing)
+  - [Safety Filtering (Input and Output)](#safety-filtering-input-and-output)
+    - [Input Filtering](#input-filtering)
+    - [Output Filtering](#output-filtering)
+    - [The Layered Defense Principle](#the-layered-defense-principle)
+  - [What "Good Enough" Means](#what-good-enough-means)
+  - [The Feedback Loop Back Into Training](#the-feedback-loop-back-into-training)
+  - [The Honest Limitations](#the-honest-limitations)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Evaluation and Safety
 
-> **File 13 of 14** · [← Back: Mid-Training and RLVR](MidTrainingAndRLVR.md)
-> · [Back to index](README.md)
+> **File 13 of 15** · [← Back: Mid-Training and RLVR](MidTrainingAndRLVR.md)
+> · [Next: Drift →](Drift.md)
 
 ## Why This File Exists
 
@@ -297,5 +324,5 @@ crash-test a car. You can only reduce risk, monitor in production, and iterate.
 | **Calibration**               | Whether the model's confidence matches its actual accuracy                             |
 | **Feedback loop**             | Eval results inform what data to add or what to retrain next                           |
 
-> **End of series.**  
-> [Back to index](README.md)
+> **Next up:** [Drift →](Drift.md)  
+> Why deployed models change

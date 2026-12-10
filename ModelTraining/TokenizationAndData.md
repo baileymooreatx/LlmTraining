@@ -1,6 +1,28 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Tokenization and Training Data](#tokenization-and-training-data)
+  - [The Problem](#the-problem)
+  - [What a Token Actually Is](#what-a-token-actually-is)
+  - [How the Tokenizer Is Built: Byte Pair Encoding (BPE)](#how-the-tokenizer-is-built-byte-pair-encoding-bpe)
+    - [Step 1: Start with bytes](#step-1-start-with-bytes)
+    - [Step 2: Count pairs](#step-2-count-pairs)
+    - [Step 3: Merge the most frequent pair](#step-3-merge-the-most-frequent-pair)
+    - [Step 4: Repeat](#step-4-repeat)
+    - [The result](#the-result)
+    - [Encoding new text](#encoding-new-text)
+  - [From Token IDs to Network Input](#from-token-ids-to-network-input)
+  - [Where the Training Text Comes From](#where-the-training-text-comes-from)
+  - [Data Cleaning](#data-cleaning)
+  - [The "Data Mixing" Concept](#the-data-mixing-concept)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Tokenization and Training Data
 
-> **File 6 of 14** · [← Back: Gradient Descent And 
+> **File 6 of 15** · [← Back: Gradient Descent And 
 > Optimizers](GradientDescentAndOptimizers.md) 
 > · [Next: Pre-training →](Pretraining.md)
 

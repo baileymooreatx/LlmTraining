@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Proximal Policy Optimization](#proximal-policy-optimization)
+  - [The Setup](#the-setup)
+  - [The Core Problem PPO Solves](#the-core-problem-ppo-solves)
+  - [Why It's Expensive](#why-its-expensive)
+  - [In One Sentence](#in-one-sentence)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Proximal Policy Optimization
 
 Proximal Policy Optimization (PPO) is the specific reinforcement learning

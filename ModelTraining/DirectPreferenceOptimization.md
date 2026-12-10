@@ -1,6 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Direct Preference Optimization (DPO)](#direct-preference-optimization-dpo)
+  - [The Problem RLHF Solves (and the Cost of Solving It)](#the-problem-rlhf-solves-and-the-cost-of-solving-it)
+  - [What You Need: Preference Pairs](#what-you-need-preference-pairs)
+  - [The Training Loop](#the-training-loop)
+  - [The Loss Function (Intuitively)](#the-loss-function-intuitively)
+  - [The One New Hyperparameter: β (beta)](#the-one-new-hyperparameter-%CE%B2-beta)
+  - [Why It's Simpler Than RLHF](#why-its-simpler-than-rlhf)
+  - [What DPO Can't Do That RLHF Can](#what-dpo-cant-do-that-rlhf-can)
+  - [The Typical DPO Pipeline](#the-typical-dpo-pipeline)
+  - [Where DPO Sits in the Full Pipeline](#where-dpo-sits-in-the-full-pipeline)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Direct Preference Optimization (DPO)
 
-> **File 11 of 14** · [← Back: Reinforcement Learning from Human 
+> **File 11 of 15** · [← Back: Reinforcement Learning from Human 
 > Feedback](RLHF.md) 
 > · [Next: Mid-Training and RLVR →](MidTrainingAndRLVR.md)
 

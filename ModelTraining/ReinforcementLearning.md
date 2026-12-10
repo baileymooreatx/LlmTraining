@@ -1,6 +1,25 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Reinforcement Learning (RL)](#reinforcement-learning-rl)
+  - [The Problem with SFT](#the-problem-with-sft)
+  - [The Core Idea](#the-core-idea)
+  - [A Concrete Example: CartPole](#a-concrete-example-cartpole)
+  - [The Key Terms](#the-key-terms)
+  - [How It Connects to What You Already Know](#how-it-connects-to-what-you-already-know)
+  - [The Credit Assignment Problem](#the-credit-assignment-problem)
+  - [Exploration vs. Exploitation](#exploration-vs-exploitation)
+  - [Why RL Is Hard to Train](#why-rl-is-hard-to-train)
+  - [What RL Does NOT Do](#what-rl-does-not-do)
+  - [The Illusion of Agent Desire](#the-illusion-of-agent-desire)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Reinforcement Learning (RL)
 
-> **File 9 of 14** · [← Back: Supervised Fine Tuning](SupervisedFineTuning.md) 
+> **File 9 of 15** · [← Back: Supervised Fine Tuning](SupervisedFineTuning.md) 
 > · [Next: Reinforcement Learning from Human Feedback →](RLHF.md)
 
 ## The Problem with SFT

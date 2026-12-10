@@ -1,3 +1,26 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Low-Rank Adaptation (LoRA)](#low-rank-adaptation-lora)
+  - [The Problem: Full Fine-Tuning Is Expensive](#the-problem-full-fine-tuning-is-expensive)
+  - [The Core Idea](#the-core-idea)
+    - [Why this works](#why-this-works)
+    - [Concrete numbers](#concrete-numbers)
+  - [What "Frozen Base + Adapter" Means Mechanically](#what-frozen-base--adapter-means-mechanically)
+  - [The Hyperparameters](#the-hyperparameters)
+    - [Choosing the rank](#choosing-the-rank)
+  - [QLoRA: LoRA on a Quantized Base](#qlora-lora-on-a-quantized-base)
+    - [Why this matters](#why-this-matters)
+    - [How 4-bit quantization works (briefly)](#how-4-bit-quantization-works-briefly)
+    - [The training loop (identical to LoRA)](#the-training-loop-identical-to-lora)
+  - [LoRA vs. QLoRA: When to Use Which](#lora-vs-qlora-when-to-use-which)
+  - [What LoRA Does NOT Change](#what-lora-does-not-change)
+  - [Merging Adapters for Deployment](#merging-adapters-for-deployment)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Low-Rank Adaptation (LoRA)  
 
 ## The Problem: Full Fine-Tuning Is Expensive

@@ -1,6 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Supervised Fine-Tuning (SFT)](#supervised-fine-tuning-sft)
+  - [The Problem](#the-problem)
+  - [What the Training Data Looks Like](#what-the-training-data-looks-like)
+  - [How the Training Loop Differs from Pretraining](#how-the-training-loop-differs-from-pretraining)
+    - [1. The loss is computed on response tokens only](#1-the-loss-is-computed-on-response-tokens-only)
+    - [2. The learning rate is much smaller](#2-the-learning-rate-is-much-smaller)
+  - [Scale](#scale)
+  - [What SFT Actually Teaches](#what-sft-actually-teaches)
+  - [What SFT Still Can't Do](#what-sft-still-cant-do)
+  - [The Typical SFT Pipeline](#the-typical-sft-pipeline)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Supervised Fine-Tuning (SFT)
 
-> **File 8 of 14** · [← Back: Pre-training](Pretraining.md) 
+> **File 8 of 15** · [← Back: Pre-training](Pretraining.md) 
 > · [Next: Reinforcement Learning →](ReinforcementLearning.md)
 
 ## The Problem

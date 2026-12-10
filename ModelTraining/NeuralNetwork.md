@@ -1,3 +1,22 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Neural Networks: A First Look](#neural-networks-a-first-look)
+  - [What a Neural Network Is](#what-a-neural-network-is)
+  - [The Building Block: One Neuron](#the-building-block-one-neuron)
+    - [A neuron with 3 inputs](#a-neuron-with-3-inputs)
+    - [What the weights and bias actually do](#what-the-weights-and-bias-actually-do)
+  - [A Layer](#a-layer)
+  - [The Forward Pass](#the-forward-pass)
+    - [Layer 1 (2 neurons)](#layer-1-2-neurons)
+    - [Layer 2 (1 neuron)](#layer-2-1-neuron)
+  - [What Happens to the Inputs at Each Stage](#what-happens-to-the-inputs-at-each-stage)
+  - [What's Missing From This Picture](#whats-missing-from-this-picture)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Neural Networks: A First Look
 
 > **File 1 of 2** · [Next: Weights.md →](Weights.md)

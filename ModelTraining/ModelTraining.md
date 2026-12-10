@@ -1,6 +1,21 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Model Training](#model-training)
+  - [Stages](#stages)
+    - [1. Data Collection & Cleaning](#1-data-collection--cleaning)
+    - [2. Pre-training](#2-pre-training)
+    - [3. Mid-Training (newer, ~2024 onward)](#3-mid-training-newer-2024-onward)
+    - [4. Supervised Fine-Tuning (SFT)](#4-supervised-fine-tuning-sft)
+    - [5. Alignment / Preference Optimization](#5-alignment--preference-optimization)
+  - [Cost Distribution](#cost-distribution)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Model Training  
 
-> **File 1 of 14** · [Next: Weights and Forward Pass 
+> **File 1 of 15** · [Next: Weights and Forward Pass 
 > →](WeightsAndForwardPass.md)
 
 LLM training is a **multi-stage process** that transforms a 
@@ -103,4 +118,4 @@ adjusting weights via gradient descent, but on different data with different
 objectives.
 
 > **Next up:** [Weights and Forward Pass →](WeightsAndForwardPass.md)  
-> how the model works  
+> How the model works  

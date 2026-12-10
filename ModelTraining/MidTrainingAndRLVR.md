@@ -1,6 +1,32 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Mid-Training and RLVR](#mid-training-and-rlvr)
+  - [Two New Stages](#two-new-stages)
+  - [Mid-Training](#mid-training)
+    - [What It Is](#what-it-is)
+    - [Why It Exists](#why-it-exists)
+    - [What's Different from pre-training](#whats-different-from-pre-training)
+    - [The Context Extension](#the-context-extension)
+    - [Synthetic Data](#synthetic-data)
+    - [Where It Sits](#where-it-sits)
+  - [Reinforcement Learning with Verifiable Rewards (RLVR)](#reinforcement-learning-with-verifiable-rewards-rlvr)
+    - [The Core Idea](#the-core-idea)
+    - [Why This Is Powerful](#why-this-is-powerful)
+    - [The Training Loop](#the-training-loop)
+    - [GRPO (Group Relative Policy Optimization)](#grpo-group-relative-policy-optimization)
+    - [Emergent Reasoning (Chain-of-Thought)](#emergent-reasoning-chain-of-thought)
+    - [What RLVR Teaches (and Doesn't)](#what-rlvr-teaches-and-doesnt)
+    - [The Full Modern Pipeline (2025+)](#the-full-modern-pipeline-2025)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Mid-Training and RLVR
 
-> **File 12 of 14** · [← Back: Direct Preference Optimization](DirectPreferenceOptimization.md) 
+> **File 12 of 15** · [← Back: Direct Preference 
+> Optimization](DirectPreferenceOptimization.md) 
 > · [Next: Evaluation and Safety →](EvaluationAndSafety.md)
 
 ## Two New Stages

@@ -1,6 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Weights and the Forward Pass](#weights-and-the-forward-pass)
+  - [What a Neural Network Actually Is](#what-a-neural-network-actually-is)
+  - [The Building Block: One Neuron](#the-building-block-one-neuron)
+  - [Weights vs. Biases vs. Parameters](#weights-vs-biases-vs-parameters)
+  - [Layers and the Forward Pass](#layers-and-the-forward-pass)
+  - [Activation Functions](#activation-functions)
+    - [ReLU (Rectified Linear Unit)](#relu-rectified-linear-unit)
+    - [Other common activations](#other-common-activations)
+  - [Why Depth Matters](#why-depth-matters)
+  - [What the Forward Pass Produces (for an LLM)](#what-the-forward-pass-produces-for-an-llm)
+  - [Quick Reference](#quick-reference)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Weights and the Forward Pass
 
-> **File 2 of 14** · [← Back to Model Training](ModelTraining.md) 
+> **File 2 of 15** · [← Back to Model Training](ModelTraining.md) 
 > · [Next: Activation Functions →](ActivationFunctions.md)
 
 ## What a Neural Network Actually Is
